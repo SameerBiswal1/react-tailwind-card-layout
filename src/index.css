@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+body {
+    background-image: url('bg-2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* optional: keeps bg fixed while scrolling */
+    min-height: 100vh;
+  }
+
+
+#right::-webkit-scrollbar{
+    display: none;
+    overflow-x: auto;
+    white-space: nowrap;
+}
